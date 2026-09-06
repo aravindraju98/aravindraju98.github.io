@@ -1,0 +1,7 @@
+.cursor/
+.claude/
+.gemini/
+.agent/
+.impeccable/
+.DS_Store
+Thumbs.db

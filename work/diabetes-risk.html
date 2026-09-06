@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Diabetes risk prediction on the CDC BRFSS health indicators file — methods, drivers, and limits.">
+  <title>Diabetes risk prediction — Aravind Raju</title>
+  <link rel="icon" href="../assets/logo/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,640;12..96,700&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="../index.html">Aravind Raju</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="../index.html#work">Work</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+          <li><a class="resume" href="../assets/download/Aravind%20Raju%20Resume.pdf">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="case wrap">
+    <p class="case-back"><a href="../index.html#work">← Selected work</a></p>
+    <h1>Diabetes risk prediction</h1>
+    <p class="lede">A scoring model on public health-survey records so a nontechnical reader can see which structured risk factors the model uses — and what the file cannot prove.</p>
+    <table class="facts">
+      <tr><th scope="row">Decision</th><td>Who sits in a higher predicted-risk group, given survey indicators already on file.</td></tr>
+      <tr><th scope="row">Data</th><td>CDC Diabetes Health Indicators (BRFSS). About 253,680 adult records. BMI, blood pressure, cholesterol, age, activity, smoking, diet indicators. Free download from UCI / Kaggle; no DUA.</td></tr>
+      <tr><th scope="row">Method</th><td>Cleaning and quality checks, then logistic regression, random forest, and a small neural net. Threshold tradeoffs reported with AUC, precision, and recall.</td></tr>
+      <tr><th scope="row">Readout</th><td>Top drivers in plain language: BMI, age, blood pressure, lifestyle indicators. Methods and survey-bias limits written for a clinical stakeholder, not a Kaggle board.</td></tr>
+    </table>
+    <h2>Why this project</h2>
+    <p>It pairs with the Camelyon16 imaging work: here the data is structured and survey-like. That is closer to how a health system actually scores risk from fields it already collects.</p>
+    <h2>Limitation</h2>
+    <p class="limitation">BRFSS is a telephone survey, not a chart extract. The model ranks survey-based risk. It does not diagnose, and it does not support a causal claim about any single behavior. Test AUC is omitted here until it is confirmed from a rerun of the notebook.</p>
+    <p>The repo is a <code>train.py</code> that downloads the public file, compares logistic / forest / MLP, and writes a threshold table so a reader can see the false-negative vs follow-up tradeoff. Test AUC is only quoted after that run.</p>
+    <div class="actions">
+      <a class="btn btn-solid" href="https://github.com/aravindraju98/diabetes-risk-prediction">GitHub</a>
+      <a class="btn" href="https://archive.ics.uci.edu/dataset/891/cdc+diabetes+health+indicators">UCI dataset</a>
+    </div>
+  </main>
+  <footer class="site-footer wrap">
+    <p>© 2026 Aravind Raju</p>
+    <p><a href="mailto:aravindraju201@gmail.com">aravindraju201@gmail.com</a></p>
+  </footer>
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A small RAGAS harness for faithfulness, answer relevancy, and retrieval quality.">
+  <title>RAGAS retrieval evaluation — Aravind Raju</title>
+  <link rel="icon" href="../assets/logo/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,640;12..96,700&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="../index.html">Aravind Raju</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="../index.html#work">Work</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+          <li><a class="resume" href="../assets/download/Aravind%20Raju%20Resume.pdf">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="case wrap">
+    <p class="case-back"><a href="../index.html#work">← Selected work</a></p>
+    <h1>RAGAS retrieval evaluation</h1>
+    <p class="lede">A small harness that scores a toy RAG set the way I score production answers at work: is the claim supported, does it address the question, and did retrieval bring the right chunks.</p>
+    <table class="facts">
+      <tr><th scope="row">Faithfulness</th><td>Are answer claims supported by retrieved context? Hallucination check.</td></tr>
+      <tr><th scope="row">Answer relevancy</th><td>Does the answer address the question that was asked?</td></tr>
+      <tr><th scope="row">Context precision</th><td>Are retrieved chunks useful, or mostly noise?</td></tr>
+      <tr><th scope="row">Context recall</th><td>Did retrieval cover what the ground-truth answer needed?</td></tr>
+    </table>
+    <h2>How it is used</h2>
+    <p>Four planted rows: a grounded answer, a hallucination, an answer to the wrong question, and good prose over bad retrieval. Heuristic mode runs with no API key. Optional RAGAS mode uses an LLM judge. Either way I open the low rows and label the error mode. A single average is not a ship decision.</p>
+    <h2>Limitation</h2>
+    <p class="limitation">Synthetic rows, not production logs. This page does not call a model. Swap <code>sample_data.json</code> for your own set.</p>
+    <div class="actions">
+      <a class="btn btn-solid" href="https://github.com/aravindraju98/ragas-eval-demo">GitHub</a>
+      <a class="btn" href="mailto:aravindraju201@gmail.com">Email</a>
+    </div>
+  </main>
+  <footer class="site-footer wrap">
+    <p>© 2026 Aravind Raju</p>
+    <p><a href="mailto:aravindraju201@gmail.com">aravindraju201@gmail.com</a></p>
+  </footer>
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

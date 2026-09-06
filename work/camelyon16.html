@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Camelyon16 metastasis detection: patch pipeline and transfer learning on histopathology images.">
+  <title>Camelyon16 metastasis detection — Aravind Raju</title>
+  <link rel="icon" href="../assets/logo/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,640;12..96,700&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="../index.html">Aravind Raju</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="../index.html#work">Work</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+          <li><a class="resume" href="../assets/download/Aravind%20Raju%20Resume.pdf">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="case wrap">
+    <p class="case-back"><a href="../index.html#work">← Selected work</a></p>
+    <h1>Camelyon16 metastasis detection</h1>
+    <p class="lede">An imaging pipeline on heterogeneous histopathology: structured patch labels plus whole-slide images, built as a screening-style workflow rather than a leaderboard run.</p>
+    <table class="facts">
+      <tr><th scope="row">Setting</th><td>Magnimind Deep Learning workshop, using the Camelyon16 metastasis-detection task.</td></tr>
+      <tr><th scope="row">Pipeline</th><td>Tissue masking, patch extraction, MobileNetV2 transfer learning in TensorFlow / Keras, then error review on slides the model misses.</td></tr>
+      <tr><th scope="row">Evaluation</th><td>AUC, precision, and recall. Generalization and confounders written down for a healthcare reader.</td></tr>
+    </table>
+    <h2>Why it sits next to the BRFSS work</h2>
+    <p>One project is structured survey risk. This one is unstructured imaging. Together they show the same habit on two data shapes: define the decision, evaluate it, and say what the model is not allowed to claim.</p>
+    <h2>What runs in the repo</h2>
+    <p>Camelyon16 slides are huge. The public folder ships the same loop on synthetic patches — generate tiles, train, held-out AUC, look at failures — so someone can run it without the challenge dump. The workshop used real WSIs and MobileNetV2. Neither number belongs on a clinical leaderboard.</p>
+    <h2>Limitation</h2>
+    <p class="limitation">Workshop-scale compute. This is not a deployed pathology product and it is not trained on a hospital archive.</p>
+    <div class="actions">
+      <a class="btn btn-solid" href="https://github.com/aravindraju98/camelyon16-metastasis-detection">GitHub</a>
+      <a class="btn" href="mailto:aravindraju201@gmail.com">Email</a>
+    </div>
+  </main>
+  <footer class="site-footer wrap">
+    <p>© 2026 Aravind Raju</p>
+    <p><a href="mailto:aravindraju201@gmail.com">aravindraju201@gmail.com</a></p>
+  </footer>
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

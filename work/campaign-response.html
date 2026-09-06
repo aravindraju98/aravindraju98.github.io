@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Campaign response scoring on UCI Bank Marketing, without using call duration.">
+  <title>Campaign response scoring — Aravind Raju</title>
+  <link rel="icon" href="../assets/logo/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,640;12..96,700&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="../index.html">Aravind Raju</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="../index.html#work">Work</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+          <li><a class="resume" href="../assets/download/Aravind%20Raju%20Resume.pdf">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="case wrap">
+    <p class="case-back"><a href="../index.html#work">← Selected work</a></p>
+    <h1>Campaign response scoring</h1>
+    <p class="lede">Score who is likely to say yes before you contact them. Same decision as building an annual-fund or reunion ask list — on a public direct-response file.</p>
+    <table class="facts">
+      <tr><th scope="row">Decision</th><td>Who to call or mail, ranked, before the conversation happens.</td></tr>
+      <tr><th scope="row">Data</th><td>UCI Bank Marketing, bank-full.csv. 45,211 rows. About 12% responders.</td></tr>
+      <tr><th scope="row">Leak control</th><td><code>duration</code> is dropped. That field is only known after the call. Keeping it would leak the outcome.</td></tr>
+    </table>
+    <h2>Held-out results</h2>
+    <table class="metrics">
+      <thead>
+        <tr><th>Model</th><th>ROC-AUC</th><th>Avg. precision</th><th>Precision</th><th>Recall</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Logistic regression</td><td>0.752</td><td>0.394</td><td>0.268</td><td>0.596</td></tr>
+        <tr><td>Random forest</td><td>0.791</td><td>0.442</td><td>0.398</td><td>0.575</td></tr>
+      </tbody>
+    </table>
+    <h2>If you only call the top of the file</h2>
+    <table class="metrics">
+      <thead>
+        <tr><th>List depth</th><th>Contacted</th><th>Precision</th><th>Recall</th><th>Lift vs base</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Top 5%</td><td>452</td><td>0.591</td><td>0.252</td><td>5.05×</td></tr>
+        <tr><td>Top 10%</td><td>904</td><td>0.499</td><td>0.426</td><td>4.26×</td></tr>
+        <tr><td>Top 20%</td><td>1,808</td><td>0.353</td><td>0.604</td><td>3.02×</td></tr>
+      </tbody>
+    </table>
+    <p>Random forest. Base response rate is 12%. Top logistic drivers: previous campaign success and contact month.</p>
+    <h2>Limitation</h2>
+    <p class="limitation">The source is a public retail campaign file, not alumni gifts. The method is the campaign-scoring workflow: rank who to contact, hold out a test set, refuse leaky features, explain seasonality and prior response.</p>
+    <div class="actions">
+      <a class="btn btn-solid" href="https://github.com/aravindraju98/campaign-response-scoring">GitHub</a>
+      <a class="btn" href="mailto:aravindraju201@gmail.com">Email</a>
+    </div>
+  </main>
+  <footer class="site-footer wrap">
+    <p>© 2026 Aravind Raju</p>
+    <p><a href="mailto:aravindraju201@gmail.com">aravindraju201@gmail.com</a></p>
+  </footer>
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Donor propensity and capacity scoring on the public UCI Adult file.">
+  <title>Donor propensity scoring — Aravind Raju</title>
+  <link rel="icon" href="../assets/logo/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,640;12..96,700&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="../index.html">Aravind Raju</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="../index.html#work">Work</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+          <li><a class="resume" href="../assets/download/Aravind%20Raju%20Resume.pdf">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="case wrap">
+    <p class="case-back"><a href="../index.html#work">← Selected work</a></p>
+    <h1>Donor propensity scoring</h1>
+    <p class="lede">Rank who is likely to sit in a high-capacity giving segment, with drivers a gift officer can read. Public census data as a capacity proxy — not a CRM extract.</p>
+    <table class="facts">
+      <tr><th scope="row">Decision</th><td>Who belongs on an ask list if “high capacity” is income above $50K on the CharityML formulation of UCI Adult.</td></tr>
+      <tr><th scope="row">Data</th><td>32,561 census records. Age, education, occupation, marital status, hours, capital gain and loss. Public, reproducible, no DUA.</td></tr>
+      <tr><th scope="row">Method</th><td>Feature engineering on education, occupation, marital status, and capital income. Logistic regression for interpretable drivers; random forest for rank quality. Held-out 20% test.</td></tr>
+    </table>
+    <h2>Held-out results</h2>
+    <table class="metrics">
+      <thead>
+        <tr><th>Model</th><th>ROC-AUC</th><th>Avg. precision</th><th>Precision</th><th>Recall</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Logistic regression</td><td>0.907</td><td>0.770</td><td>0.566</td><td>0.850</td></tr>
+        <tr><td>Random forest</td><td>0.917</td><td>0.796</td><td>0.571</td><td>0.878</td></tr>
+      </tbody>
+    </table>
+    <h2>If you only work the top of the list</h2>
+    <table class="metrics">
+      <thead>
+        <tr><th>List depth</th><th>Contacted</th><th>Precision</th><th>Recall</th><th>Lift vs base</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Top 5%</td><td>325</td><td>0.960</td><td>0.199</td><td>3.99×</td></tr>
+        <tr><td>Top 10%</td><td>651</td><td>0.896</td><td>0.372</td><td>3.72×</td></tr>
+        <tr><td>Top 20%</td><td>1,302</td><td>0.767</td><td>0.637</td><td>3.19×</td></tr>
+      </tbody>
+    </table>
+    <p>Random forest. Base rate is 24%. Strongest logistic drivers: capital gain, married-civ-spouse, occupation. Country effects are proxy patterns, not causes.</p>
+    <h2>Limitation</h2>
+    <p class="limitation">This is a capacity proxy on public census data, not a model trained on alumni gifts. The method — classify likely donors, rank an ask list, explain drivers — is what advancement data science does once it has CRM history.</p>
+    <div class="actions">
+      <a class="btn btn-solid" href="https://github.com/aravindraju98/donor-propensity-scoring">GitHub</a>
+      <a class="btn" href="mailto:aravindraju201@gmail.com">Email</a>
+    </div>
+  </main>
+  <footer class="site-footer wrap">
+    <p>© 2026 Aravind Raju</p>
+    <p><a href="mailto:aravindraju201@gmail.com">aravindraju201@gmail.com</a></p>
+  </footer>
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

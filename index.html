@@ -1,763 +1,260 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Aravind Raju - Data Science Professional Portfolio. Expert in Machine Learning, Data Analytics, and AI Engineering.">
-    <meta name="keywords" content="Data Science, Machine Learning, AI, Data Analytics, Python, SQL, Portfolio">
-    <meta name="author" content="Aravind Raju">
-    
-    <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="Aravind Raju - Data Science Professional">
-    <meta property="og:description" content="Data Science Professional specializing in ML, Analytics & AI Engineering">
-    <meta property="og:image" content="assets/images/profile.jpg">
-    <meta property="og:url" content="https://aravindraju98.github.io">
-    
-    <!-- Twitter Meta Tags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Aravind Raju - Data Science Professional">
-    <meta name="twitter:description" content="Data Science Professional specializing in ML, Analytics & AI Engineering">
-    
-    <title>Aravind Raju - Data Science Professional</title>
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="assets/css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aravind Raju, data scientist in the NYC metro. Scoring systems, evaluations, and the data layer behind them.">
+  <meta name="author" content="Aravind Raju">
+  <meta property="og:title" content="Aravind Raju — Data Scientist">
+  <meta property="og:description" content="Scoring systems, evaluations, and the data layer behind them.">
+  <meta property="og:image" content="https://aravindraju98.github.io/assets/images/about/profilepic.png">
+  <meta property="og:url" content="https://aravindraju98.github.io">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Aravind Raju — Data Scientist</title>
+  <link rel="icon" href="assets/logo/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,640;12..96,700&family=IBM+Plex+Mono:wght@400&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <a href="#home">AR</a>
-            </div>
-            <ul class="nav-menu" id="nav-menu">
-                <li class="nav-item">
-                    <a href="#home" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#about" class="nav-link">About</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#skills" class="nav-link">Skills</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#certifications" class="nav-link">Certifications</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#publications" class="nav-link">Publications</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#experience" class="nav-link">Experience</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#portfolio" class="nav-link">Portfolio</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contact" class="nav-link">Contact</a>
-                </li>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top">Aravind Raju</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="resume" href="assets/download/Aravind%20Raju%20Resume.pdf">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-photo">
+        <img src="assets/images/about/profilepic.png" width="900" height="1100" alt="Aravind Raju">
+      </div>
+      <div class="hero-copy">
+        <h1>Aravind Raju</h1>
+        <p class="hero-role">Data Scientist</p>
+        <p class="lede">I score who to contact, who is at clinical risk, and whether an answer is grounded — then I can defend the number.</p>
+        <div class="actions">
+          <a class="btn btn-solid" href="#work">See the work</a>
+          <a class="btn" href="assets/download/Aravind%20Raju%20Resume.pdf">Resume</a>
+          <a class="btn" href="mailto:aravindraju201@gmail.com">Email</a>
+        </div>
+        <p class="sub">Jersey City / NYC metro · iLink Digital · M.S., Yeshiva University</p>
+      </div>
+    </section>
+
+    <section class="section wrap" id="work">
+      <div class="section-head">
+        <h2>Work</h2>
+        <p>Scored case notes from public data and production systems. Hover a row.</p>
+      </div>
+      <ol class="work-list">
+        <li>
+          <a href="work/donor-propensity.html">
+            <span class="work-stat">0.917</span>
+            <span class="work-name">Donor propensity</span>
+            <span class="work-desc">Top 10% of the ask list: 0.90 precision, 3.7× lift over the 24% base rate.</span>
+            <span class="work-go">Case</span>
+          </a>
+        </li>
+        <li>
+          <a href="work/campaign-response.html">
+            <span class="work-stat">0.791</span>
+            <span class="work-name">Campaign response</span>
+            <span class="work-desc">No duration leak. Top 5% of the file: 5× lift over a 12% response rate.</span>
+            <span class="work-go">Case</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/aravindraju98/Telecom-Churn-Case-Study">
+            <span class="work-stat">0.93</span>
+            <span class="work-name">Telecom churn</span>
+            <span class="work-desc">100K records, 230 features. 75.9% sensitivity on at-risk customers.</span>
+            <span class="work-go">GitHub</span>
+          </a>
+        </li>
+        <li>
+          <a href="work/diabetes-risk.html">
+            <span class="work-stat">253k</span>
+            <span class="work-name">Diabetes risk</span>
+            <span class="work-desc">CDC BRFSS clinical-risk indicators. Drivers for a nontechnical reader.</span>
+            <span class="work-go">Case</span>
+          </a>
+        </li>
+        <li>
+          <a href="work/ragas-eval.html">
+            <span class="work-stat">RAGAS</span>
+            <span class="work-name">Retrieval eval</span>
+            <span class="work-desc">Faithfulness, relevancy, context precision and recall. Review the low rows.</span>
+            <span class="work-go">Case</span>
+          </a>
+        </li>
+        <li>
+          <a href="work/chonkychunker.html">
+            <span class="work-stat">PyPI</span>
+            <span class="work-name">ChonkyChunker</span>
+            <span class="work-desc">Semantic chunking for LangChain and vector databases.</span>
+            <span class="work-go">Case</span>
+          </a>
+        </li>
+        <li>
+          <a href="work/camelyon16.html">
+            <span class="work-stat">WSI</span>
+            <span class="work-name">Camelyon16</span>
+            <span class="work-desc">Metastasis detection on histopathology slides. Transfer learning, documented limits.</span>
+            <span class="work-go">Case</span>
+          </a>
+        </li>
+      </ol>
+
+      <div class="more-work">
+        <h3>Also on GitHub</h3>
+        <ul>
+          <li>
+            <a href="https://github.com/aravindraju98/Music-Recommendation-With-LLMs-Spotify-Dataset-">
+              <strong>Music recommendation with LLMs</strong>
+              <span>Spotify audio features and language queries</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/aravindraju98/SQL-Disease_model">
+              <strong>Disease data warehouse</strong>
+              <span>PostgreSQL ETL and Power BI</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/aravindraju98/Amazon-Reviews-Analysis-NLP">
+              <strong>Amazon reviews NLP</strong>
+              <span>Sentiment and topics on Kindle reviews</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://public.tableau.com/app/profile/aravind.raju1542/viz/ComplaintsAnalysisforResidentialDevelopment_17196029864540/Dashboard1">
+              <strong>Residential complaints</strong>
+              <span>Tableau dashboard</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/aravindraju98/Data-Science-Project-Rarity-of-Near-Earth-Object-NEO-Close-Approaches-to-Earth">
+              <strong>NEO close approaches</strong>
+              <span>Rarity of near-Earth approaches</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.ijres.org/papers/Volume-9/Issue-7/Series-5/G09074246.pdf">
+              <strong>COVID-19 and environment</strong>
+              <span>IJRES 9(7), 2021</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section wrap" id="experience">
+      <div class="section-head">
+        <h2>Experience</h2>
+        <p>Production data systems, stakeholder reporting, and applied models.</p>
+      </div>
+      <div class="jobs">
+        <article class="job">
+          <p class="when">2025</p>
+          <div>
+            <h3>Data Scientist <span class="org">iLink Digital</span></h3>
+            <p class="org">Paramus, NJ · May 2025 – Present</p>
+            <ul>
+              <li>Design PostgreSQL tables and access patterns for a production research assistant used by environmental scientists; partner on schema before the application is locked.</li>
+              <li>Run a batch ingestion orchestrator on Azure Functions that loads multi-source scientific records, validates completeness, and indexes them for retrieval — reporting turnaround down 70%.</li>
+              <li>Ship Python APIs and a tool-using agent over Azure AI Search; evaluate groundedness and failure modes rather than model scores alone — manual analysis down 60%.</li>
+              <li>Maintain Power BI reporting used by three business units; document limitations so downstream partners can reuse the numbers.</li>
             </ul>
-            <div class="nav-toggle" id="nav-toggle">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="hero-badge">
-                    <span>👋 Hello, I'm</span>
-                </div>
-                <h1 class="hero-title">
-                    <span class="gradient-text">Aravind Raju</span>
-                </h1>
-                <p class="hero-subtitle">Data Science Professional & AI Engineer</p>
-                <p class="hero-description">
-                    Transforming data into actionable insights through advanced analytics, 
-                    machine learning, and artificial intelligence solutions.
-                </p>
-                <div class="hero-actions">
-                    <a href="#portfolio" class="btn btn-primary">
-                        <i class="fas fa-eye"></i>
-                        View Portfolio
-                    </a>
-                    <a href="#contact" class="btn btn-outline">
-                        <i class="fas fa-envelope"></i>
-                        Get In Touch
-                    </a>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="hero-stats">
-                    <div class="stat-item">
-                        <div class="stat-number" data-target="3">0</div>
-                        <div class="stat-label">Years Experience</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number" data-target="15">0</div>
-                        <div class="stat-label">Projects Completed</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number" data-target="8">0</div>
-                        <div class="stat-label">Technologies</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="scroll-arrow"></div>
-        </div>
+          </div>
+        </article>
+        <article class="job">
+          <p class="when">2024</p>
+          <div>
+            <h3>Analytics consultant <span class="org">Yeshiva University</span></h3>
+            <p class="org">Shevet Glaubach Center, New York · Sep 2024 – Jan 2025</p>
+            <ul>
+              <li>Took a student-facing guidance system from prototype to 24/7 Azure production: reviewed 10K+ heterogeneous records, defined evaluation metrics with SMEs, then launched.</li>
+              <li>Led a four-person team and wrote operating notes so nontechnical staff could run it. Advisor workload down about 30%.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <p class="when">2021</p>
+          <div>
+            <h3>Data Analyst <span class="org">Green Heights Ventures</span></h3>
+            <p class="org">Ernakulam, India · Dec 2021 – Nov 2022</p>
+            <ul>
+              <li>Combined K-means segmentation with regression and A/B tests to identify high-value cohorts; pricing and targeting work contributed to a 12% revenue lift.</li>
+              <li>Designed SQL reporting models and Tableau packages; automated 80% of recurring reporting and fixed upstream quality issues so operations could trust daily occupancy and RevPAR.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">About Me</h2>
-                <p class="section-subtitle">Get to know me better</p>
-            </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <h3>Passionate Data Science Professional</h3>
-                    <p>
-                        I'm Aravind Raju, a dedicated Data Science professional with expertise in both 
-                        data analysis and engineering. With a master's degree in Data Analytics and 
-                        Visualization from Yeshiva University and specialization in Deep Learning, 
-                        I've cultivated strong skills in machine learning, statistical analysis, and data engineering.
-                    </p>
-                    <p>
-                        My journey from Civil Engineering to Data Science has given me a unique perspective 
-                        on solving complex problems through data-driven approaches. I'm passionate about 
-                        leveraging technology to create meaningful insights and drive business value.
-                    </p>
-                    <div class="about-highlights">
-                        <div class="highlight-item">
-                            <i class="fas fa-graduation-cap"></i>
-                            <div>
-                                <h4>Education</h4>
-                                <p>MS in Data Analytics, Yeshiva University</p>
-                            </div>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fas fa-code"></i>
-                            <div>
-                                <h4>Expertise</h4>
-                                <p>Python, SQL, ML, Deep Learning, AI</p>
-                            </div>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fas fa-chart-line"></i>
-                            <div>
-                                <h4>Focus</h4>
-                                <p>Data Analytics, ML Engineering, AI</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-image">
-                    <div class="profile-card">
-                        <img src="assets/images/about/profilepic.png" alt="Aravind Raju" class="profile-img">
-                        <div class="profile-overlay">
-                            <div class="social-links">
-                                <a href="https://www.linkedin.com/in/aravind-raju-65th/" target="_blank" aria-label="LinkedIn">
-                                    <i class="fab fa-linkedin"></i>
-                                </a>
-                                <a href="https://github.com/aravindraju98" target="_blank" aria-label="GitHub">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                                <a href="https://x.com/aravindraju98" target="_blank" aria-label="Twitter">
-                                    <i class="fab fa-twitter"></i>
-                                </a>
-                                <a href="https://huggingface.co/grover101" target="_blank" aria-label="HuggingFace">
-                                    <i class="fas fa-robot"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section class="about-band" id="about">
+      <div class="section wrap">
+        <div class="section-head">
+          <h2>About</h2>
+          <p>Civil engineering first. The habit I kept: treat a number as something you have to defend.</p>
         </div>
+        <div class="about-grid">
+          <div>
+            <p>Most of my recent work sits between a messy source system and a person who needs a ranked list or a grounded answer. That is schema design, quality checks, a model or retrieval step, and a short readout — not a notebook that stops at AUC.</p>
+            <div class="skill-block">
+              <h3>Languages and analysis</h3>
+              <p>Python, SQL, R, pandas, scikit-learn, hypothesis testing, regression, clustering, A/B tests</p>
+            </div>
+            <div class="skill-block">
+              <h3>Models and AI</h3>
+              <p>XGBoost, random forests, TensorFlow, PyTorch, RAG, LangGraph, LangChain, RAGAS, embeddings</p>
+            </div>
+            <div class="skill-block">
+              <h3>Platforms</h3>
+              <p>PostgreSQL, Snowflake, Databricks, Azure, AWS, Airflow, dbt, Power BI, Tableau</p>
+            </div>
+          </div>
+          <ul class="meta-list">
+            <li><span>Education</span>M.S., Data Analytics &amp; Visualization, Yeshiva University, 2023–2025. Advanced Certificate in Data Science (Deep Learning), IIIT Bangalore. B.Tech., Civil Engineering, KTU, 2017–2021.</li>
+            <li><span>Certifications</span>AWS Cloud Practitioner · DeepLearning.AI TensorFlow Developer · HackerRank SQL · GitHub Copilot</li>
+            <li><span>Authorization</span>STEM OPT through 2028</li>
+          </ul>
+        </div>
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Skills & Expertise</h2>
-                <p class="section-subtitle">Technologies and tools I work with</p>
-            </div>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3><i class="fas fa-code"></i> Programming Languages</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <div class="skill-header">
-                                <img src="assets/images/skills/python.webp" alt="Python" class="skill-icon">
-                                <span class="skill-name">Python</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-level="95"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-header">
-                                <img src="assets/images/skills/sql.png" alt="SQL" class="skill-icon">
-                                <span class="skill-name">SQL</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-level="95"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-header">
-                                <img src="assets/images/skills/r.png" alt="R" class="skill-icon">
-                                <span class="skill-name">R Programming</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-level="80"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3><i class="fas fa-brain"></i> Machine Learning & AI</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <div class="skill-header">
-                                <img src="assets/images/skills/tf.png" alt="TensorFlow" class="skill-icon">
-                                <span class="skill-name">TensorFlow</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-level="85"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-header">
-                                <img src="assets/images/skills/pytorch.png" alt="PyTorch" class="skill-icon">
-                                <span class="skill-name">PyTorch</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-level="80"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-header">
-                                <img src="assets/images/skills/genai.svg" alt="Generative AI" class="skill-icon">
-                                <span class="skill-name">Generative AI & LLMs</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-level="90"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-header">
-                                <img src="assets/images/skills/nlp.png" alt="NLP" class="skill-icon">
-                                <span class="skill-name">NLP & Transformers</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-level="88"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3><i class="fas fa-database"></i> Data & Analytics</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <div class="skill-header">
-                                <img src="assets/images/skills/powerbi.png" alt="Power BI" class="skill-icon">
-                                <span class="skill-name">Power BI</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-level="90"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-header">
-                                <img src="assets/images/skills/tableau.svg" alt="Tableau" class="skill-icon">
-                                <span class="skill-name">Tableau</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-level="88"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-header">
-                                <img src="assets/images/skills/python.webp" alt="Python Libraries" class="skill-icon">
-                                <span class="skill-name">NumPy, Pandas, Seaborn</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-level="92"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3><i class="fas fa-cloud"></i> Cloud & Big Data</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <div class="skill-header">
-                                <img src="assets/images/skills/aws.svg" alt="AWS" class="skill-icon">
-                                <span class="skill-name">AWS (Glue, Lambda, Redshift)</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-level="85"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-header">
-                                <img src="assets/images/skills/msoffice.png" alt="Azure" class="skill-icon">
-                                <span class="skill-name">Microsoft Azure</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-level="80"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-header">
-                                <img src="assets/images/skills/sql.png" alt="Databricks" class="skill-icon">
-                                <span class="skill-name">Databricks & Snowflake</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-level="75"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section class="contact-band" id="contact">
+      <div class="section wrap">
+        <div class="section-head">
+          <h2>Contact</h2>
+          <p>If a role needs someone who can score a list and leave the pipeline runnable, write.</p>
         </div>
+        <div class="contact-panel">
+          <a href="mailto:aravindraju201@gmail.com">aravindraju201@gmail.com</a>
+          <a href="https://www.linkedin.com/in/aravind-raju-65th/">LinkedIn</a>
+          <a href="https://github.com/aravindraju98">GitHub</a>
+          <a href="https://huggingface.co/grover101">Hugging Face</a>
+        </div>
+      </div>
     </section>
+  </main>
 
-    <!-- Certifications Section -->
-    <section id="certifications" class="certifications">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Certifications</h2>
-                <p class="section-subtitle">Professional credentials and achievements</p>
-            </div>
-            <div class="certifications-grid">
-                <div class="certification-item">
-                    <div class="certification-icon">
-                        <i class="fab fa-aws"></i>
-                    </div>
-                    <div class="certification-content">
-                        <h3>AWS Cloud Practitioner</h3>
-                        <p>Amazon Web Services</p>
-                        <span class="certification-badge">Cloud Computing</span>
-                    </div>
-                </div>
-                
-                <div class="certification-item">
-                    <div class="certification-icon">
-                        <i class="fas fa-brain"></i>
-                    </div>
-                    <div class="certification-content">
-                        <h3>DeepLearning.AI TensorFlow Developer</h3>
-                        <p>DeepLearning.AI</p>
-                        <span class="certification-badge">Machine Learning</span>
-                    </div>
-                </div>
-                
-                <div class="certification-item">
-                    <div class="certification-icon">
-                        <i class="fas fa-database"></i>
-                    </div>
-                    <div class="certification-content">
-                        <h3>HackerRank SQL</h3>
-                        <p>HackerRank</p>
-                        <span class="certification-badge">Database</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Publications Section -->
-    <section id="publications" class="publications">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Publications & Open Source</h2>
-                <p class="section-subtitle">Research contributions and open-source projects</p>
-            </div>
-            <div class="publications-grid">
-                <div class="publication-item">
-                    <div class="publication-icon">
-                        <i class="fas fa-microscope"></i>
-                    </div>
-                    <div class="publication-content">
-                        <h3>Exploring the impact of SARS COVID-19 on Environmental Attributes</h3>
-                        <p class="publication-journal">IJRES Volume 9, Issue 7, pp: 42-46</p>
-                        <p class="publication-date">Published: August 7, 2021</p>
-                        <div class="publication-links">
-                            <a href="https://www.ijres.org/papers/Volume-9/Issue-7/Series-5/G09074246.pdf" target="_blank" class="btn btn-sm btn-outline">
-                                <i class="fas fa-file-pdf"></i> View Paper
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="publication-item">
-                    <div class="publication-icon">
-                        <i class="fab fa-python"></i>
-                    </div>
-                    <div class="publication-content">
-                        <h3>CHONKYCHUNKER – Python Package for Semantic Text Chunking</h3>
-                        <p class="publication-journal">Open Source Python Library</p>
-                        <p class="publication-date">Released: April 2025 (v0.1.1)</p>
-                        <div class="publication-description">
-                            <p>Developed and published an open-source semantic text chunking library leveraging SentenceTransformers embeddings with Ball Tree and KNN clustering.</p>
-                            <ul class="publication-features">
-                                <li>Designed for RAG pipelines, semantic search, and vector database ingestion with LangChain-compatible document outputs</li>
-                                <li>Implemented cluster merging, token-based truncation, and overlap deduplication to optimize retrieval efficiency</li>
-                                <li>Enhanced reproducibility with comprehensive documentation, test coverage, and PyPI packaging standards</li>
-                            </ul>
-                        </div>
-                        <div class="publication-links">
-                            <a href="https://pypi.org/project/chonkychunker/" target="_blank" class="btn btn-sm btn-outline">
-                                <i class="fab fa-python"></i> PyPI
-                            </a>
-                            <a href="https://github.com/yourusername/chonkychunker" target="_blank" class="btn btn-sm btn-outline">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Professional Experience</h2>
-                <p class="section-subtitle">My journey in Data Science & AI</p>
-            </div>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>Data Science Intern</h3>
-                            <span class="timeline-period">Feb 2025 – Present</span>
-                        </div>
-                        <h4>iLink Digital Inc.</h4>
-                        <p class="timeline-location">Paramus, NJ</p>
-                        <ul class="timeline-achievements">
-                            <li>Performed exploratory data analysis (EDA) on large-scale structured and unstructured datasets using SQL and Python</li>
-                            <li>Applied statistical testing and hypothesis validation to uncover performance drivers and guide evidence-based decision-making</li>
-                            <li>Designed and implemented feature engineering pipelines leveraging SQL window functions, CTEs, and joins</li>
-                            <li>Built and evaluated predictive and classification models with cross-validation and metrics (AUC, RMSE, F1-score)</li>
-                            <li>Deployed models into production-ready workflows, integrating outputs with enterprise databases and BI dashboards</li>
-                            <li>Optimized SQL queries to reduce data processing time by 30%, ensuring efficient integration into automated pipelines</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>Artificial Intelligence Consultant</h3>
-                            <span class="timeline-period">Aug 2024 – Jan 2025</span>
-                        </div>
-                        <h4>Yeshiva University</h4>
-                        <p class="timeline-location">New York, NY</p>
-                        <ul class="timeline-achievements">
-                            <li>Led development of the SGC Career Chatbot, integrating RAG pipelines, LLMs, and LangChain for 24/7 personalized student guidance</li>
-                            <li>Deployed solution on Azure using Flask and vector databases, significantly reducing administrative workload</li>
-                            <li>Collaborated with stakeholders to define KPIs, track outcomes, and iterate on chatbot accuracy and usability</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>Data Analyst</h3>
-                            <span class="timeline-period">Dec 2021 – Nov 2022</span>
-                        </div>
-                        <h4>Green Heights Ventures and Hospitality Pvt Ltd</h4>
-                        <p class="timeline-location">Kerala, India</p>
-                        <ul class="timeline-achievements">
-                            <li>Conducted EDA on reservation, pricing, and guest feedback data using SQL and Python, uncovering seasonality and booking patterns</li>
-                            <li>Developed SQL-driven forecasting models for occupancy and revenue management, supporting optimized staff allocation and pricing strategies</li>
-                            <li>Built automated SQL queries and views for daily occupancy, RevPAR, and customer satisfaction reporting</li>
-                            <li>Partnered with marketing and operations teams to translate SQL-based insights into actionable business decisions</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Portfolio</h2>
-                <p class="section-subtitle">Featured projects and work</p>
-            </div>
-            <div class="portfolio-grid">
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio/p1.jpg" alt="Music Recommendation System">
-                        <div class="portfolio-overlay">
-                            <div class="portfolio-actions">
-                                <a href="https://github.com/aravindraju98/Music-Recommendation-With-LLMs-Spotify-Dataset-" target="_blank" class="btn btn-sm">View Project</a>
-                                <a href="https://github.com/aravindraju98/Music-Recommendation-With-LLMs-Spotify-Dataset-" target="_blank" class="btn btn-sm btn-outline">Source Code</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>Music Recommendation System with LLMs</h3>
-                        <p>Content-based music recommendation system using Spotify audio features, cosine similarity, and LLM integration for natural language queries.</p>
-                        <div class="portfolio-tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">Machine Learning</span>
-                            <span class="tag">LLMs</span>
-                            <span class="tag">Spotify API</span>
-                            <span class="tag">Streamlit</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio/p2.jpg" alt="SQL Disease Model">
-                        <div class="portfolio-overlay">
-                            <div class="portfolio-actions">
-                                <a href="https://github.com/aravindraju98/SQL-Disease_model" target="_blank" class="btn btn-sm">View Project</a>
-                                <a href="https://github.com/aravindraju98/SQL-Disease_model" target="_blank" class="btn btn-sm btn-outline">Source Code</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>SQL Disease Data Warehouse</h3>
-                        <p>Comprehensive data warehousing solution combining PostgreSQL ETL and PowerBI for disease data analysis with automated ETL processes.</p>
-                        <div class="portfolio-tags">
-                            <span class="tag">PostgreSQL</span>
-                            <span class="tag">PowerBI</span>
-                            <span class="tag">ETL</span>
-                            <span class="tag">Data Warehouse</span>
-                            <span class="tag">SQL</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio/p3.jpg" alt="NYC Complaints DWH Cloud">
-                        <div class="portfolio-overlay">
-                            <div class="portfolio-actions">
-                                <a href="https://github.com/ankitagg2008/ny-complaints-dwh-cloud" target="_blank" class="btn btn-sm">View Project</a>
-                                <a href="https://github.com/ankitagg2008/ny-complaints-dwh-cloud" target="_blank" class="btn btn-sm btn-outline">Source Code</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>NYC Complaints Data Warehouse</h3>
-                        <p>Cloud-based BI and Data Warehouse project analyzing NY complaint data using AWS services including Redshift, Glue, and QuickSight.</p>
-                        <div class="portfolio-tags">
-                            <span class="tag">AWS</span>
-                            <span class="tag">Redshift</span>
-                            <span class="tag">Glue</span>
-                            <span class="tag">QuickSight</span>
-                            <span class="tag">ETL</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio/p4.jpg" alt="Amazon Reviews NLP Analysis">
-                        <div class="portfolio-overlay">
-                            <div class="portfolio-actions">
-                                <a href="https://github.com/aravindraju98/Amazon-Reviews-Analysis-NLP" target="_blank" class="btn btn-sm">View Project</a>
-                                <a href="https://github.com/aravindraju98/Amazon-Reviews-Analysis-NLP" target="_blank" class="btn btn-sm btn-outline">Source Code</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>Amazon Reviews NLP Analysis</h3>
-                        <p>Natural Language Processing analysis of Amazon product reviews using sentiment analysis and text mining techniques.</p>
-                        <div class="portfolio-tags">
-                            <span class="tag">NLP</span>
-                            <span class="tag">Python</span>
-                            <span class="tag">Sentiment Analysis</span>
-                            <span class="tag">Text Mining</span>
-                            <span class="tag">Machine Learning</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio/p5.jpg" alt="Tableau Dashboard">
-                        <div class="portfolio-overlay">
-                            <div class="portfolio-actions">
-                                <a href="https://public.tableau.com/app/profile/aravind.raju1542/viz/ComplaintsAnalysisforResidentialDevelopment_17196029864540/Dashboard1" target="_blank" class="btn btn-sm">View Dashboard</a>
-                                <a href="https://public.tableau.com/app/profile/aravind.raju1542" target="_blank" class="btn btn-sm btn-outline">Profile</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>Residential Development Complaints Analysis</h3>
-                        <p>Interactive Tableau dashboard analyzing complaints data for residential development projects with comprehensive visualizations.</p>
-                        <div class="portfolio-tags">
-                            <span class="tag">Tableau</span>
-                            <span class="tag">Data Visualization</span>
-                            <span class="tag">Dashboard</span>
-                            <span class="tag">Analytics</span>
-                            <span class="tag">Business Intelligence</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio/Untitled.png" alt="NEO Close Approaches Analysis">
-                        <div class="portfolio-overlay">
-                            <div class="portfolio-actions">
-                                <a href="https://github.com/aravindraju98/Data-Science-Project-Rarity-of-Near-Earth-Object-NEO-Close-Approaches-to-Earth" target="_blank" class="btn btn-sm">View Project</a>
-                                <a href="https://github.com/aravindraju98/Data-Science-Project-Rarity-of-Near-Earth-Object-NEO-Close-Approaches-to-Earth" target="_blank" class="btn btn-sm btn-outline">Source Code</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>NEO Close Approaches Analysis</h3>
-                        <p>Data science project analyzing the rarity of Near-Earth Object close approaches to Earth using statistical modeling and data analysis.</p>
-                        <div class="portfolio-tags">
-                            <span class="tag">Data Science</span>
-                            <span class="tag">Python</span>
-                            <span class="tag">Statistical Analysis</span>
-                            <span class="tag">Astronomy</span>
-                            <span class="tag">Data Modeling</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <img src="assets/images/portfolio/p1.jpg" alt="Telecom Churn Analysis">
-                        <div class="portfolio-overlay">
-                            <div class="portfolio-actions">
-                                <a href="https://github.com/aravindraju98/Telecom-Churn-Case-Study" target="_blank" class="btn btn-sm">View Project</a>
-                                <a href="https://github.com/aravindraju98/Telecom-Churn-Case-Study" target="_blank" class="btn btn-sm btn-outline">Source Code</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>Telecom Churn Case Study</h3>
-                        <p>Comprehensive analysis of customer churn patterns in telecommunications using machine learning and predictive modeling techniques.</p>
-                        <div class="portfolio-tags">
-                            <span class="tag">Machine Learning</span>
-                            <span class="tag">Python</span>
-                            <span class="tag">Predictive Modeling</span>
-                            <span class="tag">Customer Analytics</span>
-                            <span class="tag">Classification</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Get In Touch</h2>
-                <p class="section-subtitle">Let's discuss your next project</p>
-            </div>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-phone"></i>
-                        </div>
-                        <div>
-                            <h4>Phone</h4>
-                            <p>201-589-7130</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div>
-                            <h4>Email</h4>
-                            <p>aravindraju98@gmail.com</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fab fa-linkedin"></i>
-                        </div>
-                        <div>
-                            <h4>LinkedIn</h4>
-                            <p><a href="https://www.linkedin.com/in/aravind-raju-65th/" target="_blank">Connect with me</a></p>
-                        </div>
-                    </div>
-                </div>
-                <div class="contact-actions">
-                    <a href="assets/download/Aravind Raju Resume.pdf" download class="btn btn-primary">
-                        <i class="fas fa-download"></i>
-                        Download Resume
-                    </a>
-                    <a href="mailto:aravindraju98@gmail.com" class="btn btn-outline">
-                        <i class="fas fa-envelope"></i>
-                        Send Email
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p>&copy; 2024 Aravind Raju. All rights reserved.</p>
-                <div class="footer-social">
-                    <a href="https://github.com/aravindraju98" target="_blank" aria-label="GitHub">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/aravind-raju-65th/" target="_blank" aria-label="LinkedIn">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://x.com/aravindraju98" target="_blank" aria-label="Twitter">
-                        <i class="fab fa-twitter"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Scroll to Top Button -->
-    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
-        <i class="fas fa-arrow-up"></i>
-    </button>
-
-    <!-- JavaScript -->
-    <script src="assets/js/main.js"></script>
+  <footer class="site-footer wrap">
+    <p>© 2026 Aravind Raju</p>
+    <p>Static site · GitHub Pages</p>
+  </footer>
+  <script src="assets/js/site.js"></script>
 </body>
 </html>
