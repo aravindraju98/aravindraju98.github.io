@@ -698,3 +698,22 @@ code {
 .latest-meta { color: #b7b0a4; font-size: 0.85rem; }
 @media (max-width: 62rem) { .latest-grid { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .latest-grid a { transition: none; } }
+
+/* Wide data-engineering card */
+.latest-wide { grid-column: 1 / -1; }
+.latest-wide a { flex-direction: row; align-items: stretch; }
+.latest-wide img {
+  width: 58%;
+  flex: none;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  object-position: center;
+  background: #fff;
+}
+.latest-wide .latest-body { justify-content: center; gap: 0.6rem; padding: 1.4rem 1.6rem; }
+.latest-kicker { color: #b7b0a4; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.latest-wide .latest-desc { flex: none; }
+@media (max-width: 62rem) {
+  .latest-wide a { flex-direction: column; }
+  .latest-wide img { width: 100%; }
+}
