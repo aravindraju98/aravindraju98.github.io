@@ -629,3 +629,97 @@ code {
 
   .job .when { margin-bottom: 0.2rem; }
 }
+
+/* Latest builds */
+.latest { margin-bottom: 2.5rem; }
+.latest h3 {
+  font-family: var(--display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0 0 1rem;
+}
+.latest-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+.latest-grid a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  height: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--ink);
+  text-decoration: none;
+  color: inherit;
+}
+.latest-grid a:hover,
+.latest-grid a:focus-visible { background: var(--yellow); }
+.latest-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top left;
+  border: 1px solid var(--rule);
+  background: var(--ink);
+}
+.latest-name {
+  font-family: var(--display);
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.latest-desc { color: var(--muted); font-size: 0.95rem; flex: 1; }
+.latest-grid a:hover .latest-desc,
+.latest-grid a:focus-visible .latest-desc { color: var(--yellow-ink); }
+.latest-meta { font-size: 0.85rem; }
+@media (max-width: 62rem) { .latest-grid { grid-template-columns: 1fr; } }
+
+/* Hero showcase: project screenshots replace the portrait */
+.hero-showcase {
+  position: relative;
+  padding: clamp(1rem, 3vw, 2rem);
+  min-height: 30rem;
+  align-items: stretch;
+}
+.hero-showcase .shot {
+  position: absolute;
+  display: block;
+  width: 72%;
+  background: var(--ink);
+  border: 2px solid var(--ink);
+  box-shadow: 0.5rem 0.5rem 0 var(--ink);
+  text-decoration: none;
+  transition: transform 0.18s ease;
+}
+.hero-showcase .shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top left;
+}
+.hero-showcase .shot span {
+  display: block;
+  padding: 0.35rem 0.6rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--display);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  font-size: 0.95rem;
+}
+.hero-showcase .shot-a { top: 5%; left: 5%; z-index: 1; }
+.hero-showcase .shot-b { top: 34%; right: 5%; z-index: 2; }
+.hero-showcase .shot-c { bottom: 5%; left: 9%; z-index: 3; width: 62%; }
+.hero-showcase .shot:hover,
+.hero-showcase .shot:focus-visible { transform: translateY(-4px); z-index: 4; }
+@media (prefers-reduced-motion: reduce) { .hero-showcase .shot { transition: none; } }
+@media (max-width: 62rem) { .hero-showcase { min-height: 34rem; } }

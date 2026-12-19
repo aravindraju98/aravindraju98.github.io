@@ -37,8 +37,19 @@
 
   <main id="main">
     <section class="hero" id="top">
-      <div class="hero-photo">
-        <img src="assets/images/about/profilepic.png" width="900" height="1100" alt="Aravind Raju">
+      <div class="hero-photo hero-showcase" aria-label="Latest projects">
+        <a class="shot shot-a" href="https://github.com/aravindraju98/loom">
+          <img src="assets/images/projects/loom.png" width="1360" height="860" alt="Loom coding agent: file explorer, agent chat and message box">
+          <span>Loom</span>
+        </a>
+        <a class="shot shot-b" href="https://github.com/aravindraju98/Forza-Telemetry-Haptics/releases">
+          <img src="assets/images/projects/forza-haptics.png" width="2560" height="1440" alt="Forza Telemetry Haptics mixer with layer toggles and an RPM-to-rumble curve">
+          <span>Forza Telemetry Haptics</span>
+        </a>
+        <a class="shot shot-c" href="https://github.com/aravindraju98/stuck-candidates">
+          <img src="assets/images/projects/stuck-candidates.png" width="1400" height="900" alt="Stuck Candidates report with days waiting per candidate (sample data)">
+          <span>Stuck Candidates</span>
+        </a>
       </div>
       <div class="hero-copy">
         <h1>Aravind Raju</h1>
@@ -58,6 +69,36 @@
         <h2>Work</h2>
         <p>Scored case notes from public data and production systems. Hover a row.</p>
       </div>
+      <div class="latest">
+        <h3>Latest builds</h3>
+        <ul class="latest-grid">
+          <li>
+            <a href="https://github.com/aravindraju98/loom">
+              <img src="assets/images/projects/loom.png" width="1360" height="860" loading="lazy" alt="Loom coding agent: a file explorer, an agent chat that has just fixed a bug, and the message box">
+              <span class="latest-name">Loom</span>
+              <span class="latest-desc">Desktop coding agent for models that run on your own GPU. Diff-approved edits, checkpoints on every message, MCP tools, built-in evals.</span>
+              <span class="latest-meta">Rust · TypeScript · Tauri · GitHub</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/aravindraju98/Forza-Telemetry-Haptics/releases">
+              <img src="assets/images/projects/forza-haptics.png" width="2560" height="1440" loading="lazy" alt="Forza Telemetry Haptics mixer: layer toggles for engine, boost, road, slip and drift, with an RPM-to-rumble curve">
+              <span class="latest-name">Forza Telemetry Haptics</span>
+              <span class="latest-desc">Turns Forza Horizon 6 telemetry into layered controller rumble. Runs as a separate process and never touches the game. 103 release downloads.</span>
+              <span class="latest-meta">C# · Windows · Releases</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/aravindraju98/stuck-candidates">
+              <img src="assets/images/projects/stuck-candidates.png" width="1400" height="900" loading="lazy" alt="Stuck Candidates report for one hiring manager, with days waiting and next action per candidate (sample data)">
+              <span class="latest-name">Stuck Candidates</span>
+              <span class="latest-desc">Weekly lists of candidates waiting too long, per hiring manager, with days, reason and next step. One offline HTML file. Screenshot uses sample data.</span>
+              <span class="latest-meta">JavaScript · GitHub</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
       <ol class="work-list">
         <li>
           <a href="work/donor-propensity.html">
@@ -163,30 +204,30 @@
     <section class="section wrap" id="experience">
       <div class="section-head">
         <h2>Experience</h2>
-        <p>Production data systems, stakeholder reporting, and applied models.</p>
+        <p>AI agents in production, evaluations, and the data behind them.</p>
       </div>
       <div class="jobs">
         <article class="job">
           <p class="when">2025</p>
           <div>
-            <h3>Data Scientist <span class="org">iLink Digital</span></h3>
-            <p class="org">Paramus, NJ · May 2025 – Present</p>
+            <h3>Full Stack AI Developer <span class="org">iLink Digital</span></h3>
+            <p class="org">Remote · Apr 2025 – Nov 2026</p>
             <ul>
-              <li>Design PostgreSQL tables and access patterns for a production research assistant used by environmental scientists; partner on schema before the application is locked.</li>
-              <li>Run a batch ingestion orchestrator on Azure Functions that loads multi-source scientific records, validates completeness, and indexes them for retrieval — reporting turnaround down 70%.</li>
-              <li>Ship Python APIs and a tool-using agent over Azure AI Search; evaluate groundedness and failure modes rather than model scores alone — manual analysis down 60%.</li>
-              <li>Maintain Power BI reporting used by three business units; document limitations so downstream partners can reuse the numbers.</li>
+              <li>Shipped a multi-agent system to live users: an orchestrator coordinates tool-calling agents (tools exposed through MCP servers, plus retrieval) for the data capture, notifications, chain of custody, and health and safety work field staff rely on; met the client weekly and fixed what broke after launch.</li>
+              <li>Designed the PostgreSQL data model for captured water, soil, and well sampling data, with validated structured output and integrations with Twilio voice and Microsoft Teams.</li>
+              <li>Built Python retrieval pipelines pulling documents daily from Amazon S3, Azure Storage, Nasuni, and SharePoint into a search index, with validation and retries.</li>
+              <li>Wrote tests and shipped through CI/CD (GitHub Actions) with code review; compared models on tool-calling accuracy and latency.</li>
             </ul>
           </div>
         </article>
         <article class="job">
           <p class="when">2024</p>
           <div>
-            <h3>Analytics consultant <span class="org">Yeshiva University</span></h3>
+            <h3>AI Consultant <span class="org">Yeshiva University</span></h3>
             <p class="org">Shevet Glaubach Center, New York · Sep 2024 – Jan 2025</p>
             <ul>
-              <li>Took a student-facing guidance system from prototype to 24/7 Azure production: reviewed 10K+ heterogeneous records, defined evaluation metrics with SMEs, then launched.</li>
-              <li>Led a four-person team and wrote operating notes so nontechnical staff could run it. Advisor workload down about 30%.</li>
+              <li>Took a generative AI assistant from prototype to 24/7 production on Azure; ran evaluations on 10K+ records and reviewed failure modes with leadership before and after release.</li>
+              <li>Led a 4-person team, worked with advisors to learn their workflow, and wrote operating guides for non-technical staff; cut advisor workload by about 30%.</li>
             </ul>
           </div>
         </article>
@@ -194,10 +235,9 @@
           <p class="when">2021</p>
           <div>
             <h3>Data Analyst <span class="org">Green Heights Ventures</span></h3>
-            <p class="org">Ernakulam, India · Dec 2021 – Nov 2022</p>
+            <p class="org">Kerala, India · Dec 2021 – Nov 2022</p>
             <ul>
-              <li>Combined K-means segmentation with regression and A/B tests to identify high-value cohorts; pricing and targeting work contributed to a 12% revenue lift.</li>
-              <li>Designed SQL reporting models and Tableau packages; automated 80% of recurring reporting and fixed upstream quality issues so operations could trust daily occupancy and RevPAR.</li>
+              <li>Analyzed business data with Excel and Python and delivered recurring performance reports to the team.</li>
             </ul>
           </div>
         </article>
