@@ -630,58 +630,71 @@ code {
   .job .when { margin-bottom: 0.2rem; }
 }
 
-/* Latest builds */
-.latest { margin-bottom: 2.5rem; }
-.latest h3 {
-  font-family: var(--display);
-  font-size: 1.1rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  margin: 0 0 1rem;
+/* Latest builds band, directly under the hero */
+.latest-band {
+  background: var(--yellow);
+  color: var(--yellow-ink);
+  padding: clamp(2.5rem, 6vw, 4.5rem) 0;
+  border-bottom: 2px solid var(--ink);
 }
+.latest-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1.5rem;
+  margin-bottom: 1.75rem;
+}
+.latest-head h2 {
+  font-family: var(--display);
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  margin: 0;
+}
+.latest-head p { margin: 0; max-width: 32rem; }
 .latest-grid {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.25rem;
+  gap: 1.5rem;
 }
 .latest-grid a {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
   height: 100%;
-  padding: 0.75rem;
-  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: var(--paper);
   text-decoration: none;
-  color: inherit;
+  border: 2px solid var(--ink);
+  box-shadow: 0.45rem 0.45rem 0 var(--ink);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 .latest-grid a:hover,
-.latest-grid a:focus-visible { background: var(--yellow); }
+.latest-grid a:focus-visible {
+  transform: translate(-3px, -3px);
+  box-shadow: 0.7rem 0.7rem 0 var(--ink);
+}
 .latest-grid img {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
   object-position: top left;
-  border: 1px solid var(--rule);
-  background: var(--ink);
+  background: #0d0d0d;
 }
+.latest-body { display: flex; flex-direction: column; gap: 0.4rem; padding: 1rem 1.1rem 1.15rem; flex: 1; }
 .latest-name {
   font-family: var(--display);
-  font-size: 1.3rem;
-  font-weight: 600;
+  font-size: clamp(1.4rem, 2.4vw, 1.8rem);
+  font-weight: 640;
   letter-spacing: -0.03em;
+  color: var(--yellow);
 }
-.latest-desc { color: var(--muted); font-size: 0.95rem; flex: 1; }
-.latest-grid a:hover .latest-desc,
-.latest-grid a:focus-visible .latest-desc { color: var(--yellow-ink); }
-.latest-meta { font-size: 0.85rem; }
+.latest-desc { color: #ece7dc; font-size: 0.97rem; flex: 1; }
+.latest-meta { color: #b7b0a4; font-size: 0.85rem; }
 @media (max-width: 62rem) { .latest-grid { grid-template-columns: 1fr; } }
-
-/* Latest builds: larger, more prominent */
-.latest-grid { gap: 1.5rem; }
-.latest-grid a { padding: 0.9rem; border-width: 2px; box-shadow: 0.4rem 0.4rem 0 var(--ink); }
-.latest-name { font-size: clamp(1.4rem, 2.4vw, 1.8rem); }
+@media (prefers-reduced-motion: reduce) { .latest-grid a { transition: none; } }
