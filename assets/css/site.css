@@ -166,8 +166,8 @@ code {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(13rem, 0.55fr) minmax(0, 1.45fr);
-  min-height: clamp(24rem, 50svh, 30rem);
+  grid-template-columns: minmax(11rem, 0.38fr) minmax(0, 1.62fr);
+  min-height: clamp(17rem, 34svh, 21rem);
   background: var(--ink);
   color: var(--paper);
 }
@@ -188,14 +188,14 @@ code {
 }
 
 .hero-copy {
-  padding: clamp(2rem, 6vw, 4.5rem) clamp(1.4rem, 4vw, 3.5rem);
+  padding: clamp(1.25rem, 3vw, 2.25rem) clamp(1.4rem, 4vw, 3.5rem);
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
 
 .hero-copy h1 {
-  font-size: clamp(3.4rem, 9vw, 6.4rem);
+  font-size: clamp(2.6rem, 6vw, 4.2rem);
   color: var(--paper);
   margin-bottom: 0.15rem;
 }
@@ -634,7 +634,7 @@ code {
 .latest-band {
   background: var(--yellow);
   color: var(--yellow-ink);
-  padding: clamp(2.5rem, 6vw, 4.5rem) 0;
+  padding: clamp(1.5rem, 3vw, 2.25rem) 0 clamp(2rem, 5vw, 3.5rem);
   border-bottom: 2px solid var(--ink);
 }
 .latest-head {
@@ -642,11 +642,11 @@ code {
   flex-wrap: wrap;
   align-items: baseline;
   gap: 0.5rem 1.5rem;
-  margin-bottom: 1.75rem;
+  margin-bottom: 1.1rem;
 }
 .latest-head h2 {
   font-family: var(--display);
-  font-size: clamp(2.4rem, 6vw, 4rem);
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
   font-weight: 700;
   letter-spacing: -0.04em;
   line-height: 1;
